@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "title": "Donor Indicator Reporting Workflow, Synthetic Demo",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Base R workflow that computes monthly and cumulative indicator achievement against targets by sex and age, applying explicit counting rules (sum of contacts, unique people, households), with pre-submission checks and short narratives. Indicators, targets and records are invented.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "indicator reporting",
+    "counting rules",
+    "monitoring and evaluation",
+    "R",
+    "synthetic data"
+  ]
+}
